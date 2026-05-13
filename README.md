@@ -1,12 +1,12 @@
-# Hi 👋, I'm Guruprakash Kannan
+# Hi , I'm Guruprakash Kannan
 
 💼 Senior Analyst - Business Analytics  
 📍 Coimbatore, India  
 
 ---
 
-## 🚀 About Me
-- Business Analytics professional in Operations & Supply Chain
+## About Me
+- Business Analytics professional in Operations management & Analytics
 - Skilled in Power BI, Power Apps, Advance Excel, VBA, SQL, Snowflake
 - Passionate about automation & cost optimization
 
